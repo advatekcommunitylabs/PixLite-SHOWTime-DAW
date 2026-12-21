@@ -2,11 +2,11 @@
 
 Trigger a SHOWTime scene when the bass comes in. Draw the brightness through the build and fade it down for the verse. The PixLite plays the files from its microSD card, so you can close [SHOWTime Studio](https://www.advateklighting.com/en-us/tools/showtime-studio) before the show.
 
-[Watch the Waveform session](https://advatekcommunitylabs.github.io/pixlite-mk3/#timeline) · [Download the Studio projects](https://advatekcommunitylabs.github.io/pixlite-mk3/#projects) · [Request beta access](https://advatekcommunitylabs.github.io/pixlite-mk3/#downloads)
+[Watch the Waveform session](https://advatekcommunitylabs.github.io/daw-plugin/#timeline) · [Download the Studio projects](https://advatekcommunitylabs.github.io/daw-plugin/#projects) · [Request beta access](https://advatekcommunitylabs.github.io/daw-plugin/#downloads)
 
 ## Availability
 
-**0.5.3 is a development preview.** The source is public for review. There are no public installers yet. See [licence status](LICENSE).
+**0.5.3 is a development preview.** The source is available under the MIT licence. Public installers are still in testing.
 
 The Windows x64 VST3 has been tested in Waveform 14 with a PixLite E16-S and A4-S Mk3 running firmware 4.0.0 and API v1.10. Testing in Ableton Live and Logic Pro is pending. Start with a mock controller and a spare project.
 
@@ -31,3 +31,9 @@ A solid colour takes over from a scene or playlist. A new file cue takes over fr
 | VST3 | [plugins/vst3](plugins/vst3) | `PixLite-SHOWTime-DAW.vst3` for Windows x64 and Apple silicon |
 | Shared plug-in | [plugins/shared](plugins/shared) | Editor, automation parameters, audio passthrough, and project state |
 | Shared PixLite core | [src](src) and [tests](tests) | Discovery, mock devices, cue scheduling, and portable tests |
+
+## Licence
+
+The original VST3 and AUv2 code and documentation are available under the [MIT licence](LICENSE). Keep the copyright and licence notice with copies. Advatek logos and the application icon are excluded. No trademark rights are granted.
+
+[Third-party notices](THIRD_PARTY_NOTICES.txt) cover the plug-in framework, SDK and other dependencies. Inter uses the [SIL Open Font License](assets/fonts/Inter-OFL.txt).

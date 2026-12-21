@@ -28,8 +28,11 @@ Copy-Item -LiteralPath $source -Destination $package -Recurse -Force
 $icon = Join-Path $package "$bundle/PlugIn.ico"
 if ([IO.File]::Exists($icon)) { [IO.File]::SetAttributes($icon, [IO.FileAttributes]::Normal) }
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'Advatek.ico') -Destination $icon
-[IO.Directory]::CreateDirectory((Join-Path $package "$bundle/Contents/Resources")) | Out-Null
-Copy-Item -LiteralPath (Join-Path $PSScriptRoot '../../assets/fonts/Inter-OFL.txt') -Destination (Join-Path $package "$bundle/Contents/Resources/Inter-OFL.txt")
+$resources = Join-Path $package "$bundle/Contents/Resources"
+[IO.Directory]::CreateDirectory($resources) | Out-Null
+foreach ($notice in 'LICENSE', 'THIRD_PARTY_NOTICES.txt', 'assets/fonts/Inter-OFL.txt') {
+    Copy-Item -LiteralPath (Join-Path $PSScriptRoot "../../$notice") -Destination $resources -Force
+}
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'Install-PixLiteVST3.ps1') -Destination $package
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'README.txt') -Destination $package
 if ((Get-FileHash -LiteralPath (Join-Path $package $module)).Hash -ne $hash) { throw 'Copy verification failed.' }
