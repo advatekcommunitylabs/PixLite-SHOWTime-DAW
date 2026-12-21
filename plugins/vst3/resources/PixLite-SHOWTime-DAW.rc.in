@@ -1,0 +1,5 @@
+101 ICON "@PROJECT_SOURCE_DIR@/installers/windows/Advatek.ico"
+"Inter-Regular.ttf" TTF "@PIXLITE_FONT_DIR@/Inter-Regular.ttf"
+"Inter-SemiBold.ttf" TTF "@PIXLITE_FONT_DIR@/Inter-SemiBold.ttf"
+"AdvatekColour.png" PNG "@PIXLITE_COLOUR_LOGO@"
+"AdvatekWhiteOrange.png" PNG "@PIXLITE_LOGO@"
